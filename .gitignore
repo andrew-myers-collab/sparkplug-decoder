@@ -1,0 +1,9 @@
+# Build output
+/spdecode
+/demo
+*.exe
+*.test
+*.out
+
+# Demo output
+demo-output.txt
