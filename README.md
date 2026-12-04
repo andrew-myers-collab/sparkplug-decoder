@@ -1,5 +1,7 @@
 # sparkplug-decoder
 
+[![ci](https://github.com/andrew-myers-collab/sparkplug-decoder/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/sparkplug-decoder/actions/workflows/ci.yml)
+
 ## Problem
 
 MQTT Sparkplug B payloads are binary Protocol Buffers messages. You cannot read a captured message without generated code, and session errors (data before birth, sequence gaps, unknown aliases) stay hidden. `spdecode` decodes Sparkplug B payload files to JSON with a hand-written protobuf wire decoder. It also checks a saved capture of messages for topic, birth and death order, sequence, and alias rules. It never connects to a broker.
@@ -126,7 +128,7 @@ JSON Lines, UTF-8, one message on each line, checked in file order:
 
 ## Sample output
 
-Tests and the demo run only in GitHub Actions; this computer cannot run Go programs. The text below is the expected `check` part of `go run ./cmd/demo`, written from the code. The real output is in the `demo-output-*` artifact of each CI run.
+Tests and the demo run only in GitHub Actions; this computer cannot run Go programs. The text below is the real `check` part of `go run ./cmd/demo` from the GitHub Actions run of 2026-12-04 (Linux). The full output is in the `demo-output-*` artifact of each CI run.
 
 ```
 == spdecode check good.jsonl ==
